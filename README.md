@@ -23,6 +23,7 @@
   - [桌面](#桌面)
 - [Shell 助手](#shell-助手)
 - [代理](#代理)
+- [代理基础设施](#代理基础设施)
 - [PR 代理](#pr-代理)
 - [应用生成器](#应用生成器)
 - [UI 生成器](#ui-生成器)
@@ -169,6 +170,11 @@
 - [Recurse ML](https://recurse.ml) - 查找AI生成代码中的错误。
 - [Zenable](https://zenable.io/) — AI护栏，学习您的团队标准并确保编码代理遵循它们，从而最大限度地提高速度和质量。
 - [Trellis](https://github.com/mindfold-ai/Trellis) - 用于Claude Code和Cursor的一体化AI框架和工具包。管理任务、规范和多代理管道。
+
+
+## 代理基础设施
+
+- [Sandscale](https://sandscale.dev/) — 把编程智能体的工作从笔记本上移走。每位开发者最多 30 个环境，每个最多 16 核、32 GB 内存。
 
 ## PR 代理
 
