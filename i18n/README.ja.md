@@ -14,6 +14,7 @@
   - [デスクトップ](#desktop)
 - [シェルアシスタント](#shell-assistants)
 - [エージェント](#agents)
+- [エージェント基盤](#エージェント基盤)
 - [PRエージェント](#pr-agents)
 - [アプリジェネレーター](#app-generators)
 - [UIジェネレーター](#ui-generators)
@@ -159,6 +160,11 @@
 - [Recurse ML](https://recurse.ml) - AI生成コードのバグを見つけます。
 - [Zenable](https://zenable.io/) — チームの標準を学習し、コーディングエージェントがそれに従うことを保証するAIガードレールで、速度と品質を最大化します。
 - [Trellis](https://github.com/mindfold-ai/Trellis) - Claude CodeとCursorのためのオールインワンAIフレームワーク＆ツールキットです。タスク、仕様、マルチエージェントパイプラインを管理します。
+
+
+## エージェント基盤
+
+- [Sandscale](https://sandscale.dev/) — コーディングエージェントの作業をノートPCから移します。開発者あたり最大30の環境、各環境は最大16コア・32GBメモリです。
 
 ## PRエージェント
 
