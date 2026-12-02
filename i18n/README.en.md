@@ -14,6 +14,7 @@ This is a curated list of AI-powered developer tools. These tools leverage AI to
   - [Desktop](#desktop)
 - [Shell assistants](#shell-assistants)
 - [Agents](#agents)
+- [Agent infrastructure](#agent-infrastructure)
 - [PR agents](#pr-agents)
 - [App generators](#app-generators)
 - [UI generators](#ui-generators)
@@ -159,6 +160,11 @@ This is a curated list of AI-powered developer tools. These tools leverage AI to
 - [Recurse ML](https://recurse.ml) - Find bugs in AI Generated Code
 - [Zenable](https://zenable.io/) — AI guardrails that learn your team's standards and ensure coding agents follow them, maximizing speed and quality.
 - [Trellis](https://github.com/mindfold-ai/Trellis) - All-in-one AI framework & toolkit for Claude Code & Cursor. Manages tasks, specs, and multi-agent pipelines.
+
+
+## Agent infrastructure
+
+- [Sandscale](https://sandscale.dev/) — Moves coding-agent work off the laptop. Each developer gets up to 30 environments, each with up to 16 cores and 32 GB of memory.
 
 ## PR agents
 
